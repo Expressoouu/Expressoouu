@@ -38,7 +38,7 @@ Side Projects       →   C++ tools, web experiments, whatever catches my eye
 
 ### 🧠 Competitive Programming
 
-[![Codeforces](https://img.shields.io/badge/Codeforces-anonymous_134-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/anonymous_134)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Chx__ini-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Chx_ini)
 [![AtCoder](https://img.shields.io/badge/AtCoder-Expressoouu-222222?style=flat-square)](https://atcoder.jp/users/Expressoouu)
 
 ---
