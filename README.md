@@ -30,7 +30,7 @@ Side Projects       →   C++ tools, web experiments, whatever catches my eye
 ### 🚀 Currently
 
 - 🏛 **M.Sc. Computer Science** — Technische Universität Hamburg
-- ⚙️ **[C++ Order Book Engine](https://github.com/Siddhant-sarkar/Orderbook)** — building High Performance Orderbook from scratch
+- ⚙️ **[C++ Order Book Engine](https://github.com/Expressoouu/orderbook)** — building High Performance Orderbook from scratch
 - 📐 Grinding **Codeforces** & **CodeChef** problems daily
 - 🌐 Maintaining **[itsmesonny.vercel.app](https://itsmesonny.vercel.app)**
 
@@ -38,7 +38,7 @@ Side Projects       →   C++ tools, web experiments, whatever catches my eye
 
 ### 🧠 Competitive Programming
 
-[![Codeforces](https://img.shields.io/badge/Codeforces-anonymous_134-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](anonymous_134)
+[![Codeforces](https://img.shields.io/badge/Codeforces-anonymous_134-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/anonymous_134)
 
 ---
 
@@ -67,8 +67,8 @@ Side Projects       →   C++ tools, web experiments, whatever catches my eye
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Siddhant-sarkar&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Siddhant-sarkar&layout=compact&hide_border=true&theme=default)
+![Stats](https://github-readme-stats.vercel.app/api?username=Expressoouu&show_icons=true&theme=default&hide_border=true&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Expressoouu&layout=compact&hide_border=true&theme=default)
 
 </div>
 
